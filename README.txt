@@ -8,6 +8,7 @@ Note it's a bit slow and there's not loading bar. I probably wrote this in O(inf
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 This program allows the user to input a file from their working directory and listen to it as an animal of their choice.
 The animal version is created using fourier analysis with varying frequency thresholds.
+Follow the instructions below if you want to run the program on your computer instead of the website above.
 –––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
 
 Prerequisites:
