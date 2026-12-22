@@ -3,7 +3,7 @@ WELCOME TO TUNAJAM
 See the working python anywhere website! https://imanbeh.pythonanywhere.com
 Upload an mp3 file and select an animal. 
 The output audio will be Fourier transformed to include only the frequencies your selected animal would hear.
-Note it's a bit slow and there's not loading bar. I probably wrote this in O(infinity) time.
+Note it's a bit slow and there's not loading bar. I probably wrote this in O (30 gazillion) time.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 This program allows the user to input a file from their working directory and listen to it as an animal of their choice.
